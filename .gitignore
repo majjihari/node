@@ -59,7 +59,6 @@ ipch/
 *.opensdf
 *.VC.opendb
 .vs/
-.vscode/
 /deps/v8/src/debug/obj
 /*.exe
 
@@ -115,3 +114,5 @@ icu_config.gypi
 deps/uv/.github/
 deps/uv/docs/code/
 deps/uv/docs/src/guide/
+config.bat
+node_modules
